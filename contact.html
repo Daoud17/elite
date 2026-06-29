@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact Us | Elite Contracting & Construction</title>
+
+    <link rel="icon" type="image/png" href="assets/img/elite-logo.png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <img
+            src="assets/img/elite-logo.png"
+            alt="Elite Contracting & Construction"
+          />
+        </a>
+
+        <nav class="navbar" id="navbar">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="page-hero">
+      <div class="page-hero-overlay"></div>
+
+      <div class="page-hero-content">
+        <h1>Contact Us</h1>
+      </div>
+    </section>
+
+    <!-- ==========================
+CONTACT INFO
+========================== -->
+
+    <section class="contact-info">
+      <div class="container contact-info-container">
+        <!-- Address -->
+
+        <div class="contact-card">
+          <h3>ADDRESS</h3>
+
+          <span class="card-line"></span>
+
+          <p>
+            Achrafieh<br />
+            Charles Malek Avenue<br />
+            Elie Kfoury Building - 2nd Floor
+          </p>
+        </div>
+
+        <!-- Phone -->
+
+        <div class="contact-card">
+          <h3>PHONE</h3>
+
+          <span class="card-line"></span>
+
+          <a href="tel:+96181661148"> +961 81 661 148 </a>
+        </div>
+
+        <!-- Email -->
+
+        <div class="contact-card">
+          <h3>EMAIL</h3>
+
+          <span class="card-line"></span>
+
+          <a href="mailto:contact@elite-leb.com"> contact@elite-leb.com </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================
+CONTACT FORM
+========================== -->
+
+    <section class="contact-form-section">
+      <div class="container">
+        <div class="form-wrapper">
+          <span class="section-subtitle"> Send Us a Message </span>
+
+          <h2>Get in Touch</h2>
+
+          <div class="title-line"></div>
+
+          <form id="contactForm">
+            <div class="form-row">
+              <!-- First Name -->
+
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="firstName"
+                  placeholder="First Name"
+                  required
+                />
+              </div>
+
+              <!-- Last Name -->
+
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="lastName"
+                  placeholder="Last Name"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <!-- Phone -->
+
+              <div class="form-group">
+                <input
+                  type="tel"
+                  id="phone"
+                  placeholder="+961 XX XXX XXX"
+                  required
+                />
+
+                <small class="error-message" id="phoneError"></small>
+              </div>
+
+              <!-- Email -->
+
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Email Address"
+                  required
+                />
+
+                <small class="error-message" id="emailError"></small>
+              </div>
+            </div>
+
+            <!-- Message -->
+
+            <div class="form-group">
+              <textarea
+                id="message"
+                rows="6"
+                placeholder="Your Message"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Submit -->
+
+            <button type="submit" class="form-btn">Submit Message</button>
+
+            <!-- Success Message -->
+
+            <p class="success-message" id="successMessage">
+              ✓ Your message has been sent successfully. We will get back to you
+              as soon as possible.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-logo">
+          <img
+            src="assets/img/elite-logo.png"
+            alt="Elite Contracting & Construction"
+          />
+        </div>
+
+        <div class="footer-info">
+          <h4>Address</h4>
+          <p>
+            Achrafieh - Charles Malek Avenue<br />
+            Elie Kfoury Building - 2nd Floor
+          </p>
+        </div>
+
+        <div class="footer-info">
+          <h4>Contact Us</h4>
+          <p>
+            <a href="tel:+96181661148">+961 81 661 148</a><br />
+            <a href="mailto:contact@elite-leb.com">contact@elite-leb.com</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
